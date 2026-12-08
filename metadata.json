@@ -1,0 +1,6 @@
+{
+  "name": "SKS Sağlıkta Kalite Denetim ve Ziyaret Yönetimi",
+  "description": "Sağlık Bakanlığı SKS, TUSKA ve ISO standartlarına uyumlu hastane iç denetim, otomatik DİF, soru bankası ve denetim komisyonu yönetim sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
